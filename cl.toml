@@ -1,0 +1,16 @@
+[package]
+name = "any-to-webp"
+version = "1.0.0"
+edition = "2026"
+description = "Pure Cluster port of TMPnews-assets-02: optimize raw images to WebP, update the URL log, sync with Git, and trigger Cloudflare deployment."
+
+[build]
+entry = "src/main.cl"
+optimization = "O3"
+target = "native"
+output = "bin/cluster-any-to-web"
+
+[dependencies]
+sysutil = "std/sysutil"
+strings = "std/strings"
+sys = "std/sys"
