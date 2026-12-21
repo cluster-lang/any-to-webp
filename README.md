@@ -1,5 +1,7 @@
 # TMPnews Assets (Cluster port)
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 This repository contains a 100% pure Cluster port of the original Node.js asset uploader (`mobile-upload.js`). The original script is kept intact.
 
 ## What the Cluster version does
