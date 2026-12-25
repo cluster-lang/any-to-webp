@@ -1,11 +1,11 @@
 // Pure Cluster upload pipeline: convert raw images with cwebp, archive raw
 // originals, prepend URLs to the log, sync Git, and trigger Cloudflare.
 
-import "std/sysutil.cl"
-import "std/sys.cl"
-import "src/paths.cl"
-import "src/filename.cl"
-import "src/files.cl"
+import std.sysutil
+import std.sys
+import src.paths
+import src.filename
+import src.files
 
 fn up_shell_quote(s: string) -> string:
     out := "'"

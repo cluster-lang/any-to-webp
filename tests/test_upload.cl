@@ -1,11 +1,11 @@
 // Pure Cluster tests for TMPnews assets filename cleaning, image discovery,
 // URL log formatting, and shell quoting.
 
-import "std/sysutil.cl"
-import "src/paths.cl"
-import "src/filename.cl"
-import "src/files.cl"
-import "src/upload.cl"
+import std.sysutil
+import src.paths
+import src.filename
+import src.files
+import src.upload
 
 fn check_eq(label: string, got: string, want: string) -> int:
     if got != want:

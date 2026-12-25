@@ -1,7 +1,7 @@
 // Entry point for the pure Cluster TMPnews assets uploader.
 
-import "std/sysutil.cl"
-import "src/upload.cl"
+import std.sysutil
+import src.upload
 
 fn up_print_usage():
     put "cluster-any-to-web (Cluster) - optimize images, log URLs, sync and deploy"

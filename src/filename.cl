@@ -6,8 +6,8 @@
 //       .replace(/^-+|-+$/g, '')
 //       .toLowerCase()
 
-import "std/strings.zk"
-import "src/paths.cl"
+import std.strings
+import src.paths
 
 fn up_is_ascii_ws(b: int) -> int:
     if b == 32 or b == 9 or b == 10 or b == 13 or b == 12 or b == 11:

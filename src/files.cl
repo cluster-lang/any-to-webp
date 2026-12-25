@@ -1,8 +1,8 @@
 // Directory traversal, image extension filtering, sorting, and file moves.
 
-import "std/strings.zk"
-import "std/sys.cl"
-import "src/paths.cl"
+import std.strings
+import std.sys
+import src.paths
 
 fn up_is_image_name(name: string) -> int:
     if str_ends_with(name, ".jpg") == 1:

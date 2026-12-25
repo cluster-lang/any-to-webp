@@ -1,6 +1,6 @@
 // Path helpers for the TMPnews assets pipeline.
 
-import "std/sysutil.cl"
+import std.sysutil
 
 fn up_github_username() -> string:
     return "TMPnews-assets"
